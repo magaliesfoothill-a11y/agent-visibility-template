@@ -1,12 +1,10 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "agent-visibility-template",
+	"name": "magalies-foothill-stay",
 	"main": "./src/worker/index.ts",
 	"compatibility_date": "2025-10-08",
 	"upload_source_maps": true,
-	"observability": {
-		"enabled": true
-	},
+	"observability": { "enabled": true },
 	"assets": {
 		"directory": "./dist/client",
 		"not_found_handling": "single-page-application",
@@ -23,9 +21,7 @@
 			"/*.md"
 		]
 	},
-	"ai": {
-		"binding": "AI"
-	},
+	"ai": { "binding": "AI" },
 	"kv_namespaces": [
 		{
 			"binding": "VISIBILITY_CACHE",
@@ -33,8 +29,8 @@
 		}
 	],
 	"vars": {
-		"SITE_NAME": "Acme Docs",
-		"SITE_DESCRIPTION": "Product documentation for the Acme platform.",
+		"SITE_NAME": "Magalies Foothill Stay",
+		"SITE_DESCRIPTION": "A relaxed accommodation stay in the peaceful Magaliesberg foothills.",
 		"AI_MODEL": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 		"ENRICHMENT_CACHE_TTL": "3600",
 		"CONTENT_SIGNAL": "ai-input=yes, search=yes, ai-train=no",
